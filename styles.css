@@ -71,6 +71,11 @@ output { color: var(--green); }
 .payment { display: grid; gap: 3px; text-align: center; color: var(--green); background: #eef1e8; border: 1px solid #d7dfd0; border-radius: 5px; padding: 12px; margin-bottom: 12px; }
 .payment strong { font-size: 20px; }
 .payment span { font-size: 14px; }
+.order-status, .email-backup { font-size: 14px; line-height: 1.5; }
+.order-status { margin: 10px 0 0; }
+.order-status:empty { margin: 0; }
+.order-status[data-error] { color: #8d3026; }
+.email-backup button { font: inherit; color: var(--green); background: transparent; border: 1px solid var(--green); border-radius: 4px; padding: 7px 10px; cursor: pointer; }
 .trap { display: none; }
 :focus-visible { outline: 2px solid #536d4b; outline-offset: 3px; }
 .receipt { min-height: 100svh; display: grid; place-items: center; padding: 20px; text-align: center; font: 500 clamp(25px, 5vw, 44px) var(--serif); }

@@ -39,7 +39,7 @@
           <h2>Make it yours.</h2>
           <p>Choose a subject and paper size, then add the photo you’d like drawn.</p>
         </div>
-        <form id="order-form" action="https://formsubmit.co/ujjwalchafle1@gmail.com" method="post" enctype="multipart/form-data">
+        <form id="order-form" action="https://formsubmit.co/ujjwalchafle1@gmail.com" method="post" enctype="multipart/form-data" target="_blank" rel="noopener">
           <input type="hidden" name="_subject" value="New Still &amp; Line portrait order">
           <input type="hidden" name="_template" value="table">
           <input type="hidden" name="_next" id="return-url">
@@ -95,6 +95,11 @@
             <span>Pay once you receive your order.</span>
           </div>
           <button class="button place" type="submit">Place order <span aria-hidden="true">→</span></button>
+          <p id="order-status" class="order-status" role="status"></p>
+          <div id="email-backup" class="email-backup" hidden>
+            <p>If the order page stalls, you can send your order by email. Attach your reference photo before sending. If you already reached the confirmation page, your order has been submitted.</p>
+            <button id="send-by-email" type="button">Open email draft</button>
+          </div>
         </form>
       </div>
     </section>
