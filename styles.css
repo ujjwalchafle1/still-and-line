@@ -68,7 +68,9 @@ input::file-selector-button { border: 0; padding: 8px 10px; border-radius: 3px; 
 .total { border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 15px 0; font-weight: 700; font-size: 15px; }
 output { color: var(--green); }
 .place { width: 100%; }
-.payment { text-align: center; color: var(--muted); font-size: 13px; margin: 12px 0 0; }
+.payment { display: grid; gap: 3px; text-align: center; color: var(--green); background: #eef1e8; border: 1px solid #d7dfd0; border-radius: 5px; padding: 12px; margin-bottom: 12px; }
+.payment strong { font-size: 20px; }
+.payment span { font-size: 14px; }
 .trap { display: none; }
 :focus-visible { outline: 2px solid #536d4b; outline-offset: 3px; }
 .receipt { min-height: 100svh; display: grid; place-items: center; padding: 20px; text-align: center; font: 500 clamp(25px, 5vw, 44px) var(--serif); }
