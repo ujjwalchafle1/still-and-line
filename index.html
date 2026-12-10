@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Order a custom pencil portrait from your favourite photo. Paper sizes from £20.">
+  <title>Still &amp; Line — Custom Pencil Portraits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="order.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">✦</span> Still &amp; Line</a>
+      <a class="nav-link" href="#order">Order a portrait <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">Custom pencil portraits</p>
+        <h1>Someone you love.<br><em>Drawn in pencil.</em></h1>
+        <p class="intro">Turn a favourite photo into a pencil portrait of the people and pets you love.</p>
+        <a class="button" href="#order">Order your portrait <span aria-hidden="true">↘</span></a>
+        <span class="starting">From £20</span>
+      </div>
+      <figure>
+        <img src="assets/portrait.jpg" alt="Sample graphite portrait of a woman and her dog on textured drawing paper" width="1200" height="800" fetchpriority="high">
+        <figcaption>AI-generated sample <span aria-hidden="true">·</span> Graphite on paper</figcaption>
+      </figure>
+    </section>
+    <section class="order-section" id="order">
+      <div class="wrap order-layout">
+        <div class="order-intro">
+          <p class="eyebrow">Your portrait</p>
+          <h2>Make it yours.</h2>
+          <p>Choose a subject and paper size, then add the photo you’d like drawn.</p>
+        </div>
+        <form id="order-form" action="https://formsubmit.co/ujjwalchafle1@gmail.com" method="post" enctype="multipart/form-data">
+          <input type="hidden" name="_subject" value="New Still &amp; Line portrait order">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_next" id="return-url">
+          <label class="trap" aria-hidden="true">Leave empty <input name="_honey" tabindex="-1" autocomplete="off"></label>
+
+          <label for="subject">Portrait subject <span>*</span></label>
+          <select id="subject" name="Portrait subject" required>
+            <option value="" disabled selected>Choose a subject</option>
+            <option>Pets</option><option>Kids</option><option>Couples</option>
+            <option>Parents</option><option>Babies</option>
+          </select>
+
+          <fieldset>
+            <legend>Paper size <span>*</span></legend>
+            <div class="sizes">
+              <label class="size"><input type="radio" name="Paper size and price" value="A5 — £20" data-price="20" required><strong>A5</strong><small>148 × 210 mm</small><b>£20</b></label>
+              <label class="size"><input type="radio" name="Paper size and price" value="A4 — £30" data-price="30"><strong>A4</strong><small>210 × 297 mm</small><b>£30</b></label>
+              <label class="size"><input type="radio" name="Paper size and price" value="A3 — £45" data-price="45"><strong>A3</strong><small>297 × 420 mm</small><b>£45</b></label>
+            </div>
+          </fieldset>
+
+          <label for="reference">Reference photo <span>*</span></label>
+          <div class="upload">
+            <input id="reference" type="file" name="attachment" accept="image/jpeg,image/png" aria-describedby="photo-help" required>
+            <small id="photo-help">Upload a clear JPG or PNG up to 10 MB.</small>
+          </div>
+
+          <div class="form-grid">
+            <div><label for="name">Full name <span>*</span></label><input id="name" name="Full name" required autocomplete="name" maxlength="120"></div>
+            <div><label for="email">Email address <span>*</span></label><input id="email" type="email" name="email" required autocomplete="email" maxlength="254"></div>
+            <div><label for="phone">Phone number <span>*</span></label><input id="phone" type="tel" name="Phone" required autocomplete="tel" maxlength="40"></div>
+            <div><label for="occasion">Occasion <small>(optional)</small></label><input id="occasion" name="Occasion" placeholder="e.g. Birthday" maxlength="120"></div>
+          </div>
+          <label for="message">Special message <small>(optional)</small></label>
+          <textarea id="message" name="Special message" rows="3" maxlength="1500" placeholder="Add a dedication or tell us about your portrait."></textarea>
+          <p class="data-note">Your contact details and photo are sent via FormSubmit to fulfil your order.</p>
+          <div class="total">
+            <span>Portrait total</span>
+            <output id="total" aria-live="polite">Select a size</output>
+          </div>
+          <button class="button place" type="submit">Place order <span aria-hidden="true">→</span></button>
+          <p class="payment">Pay once you receive your order.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">✦</span> Still &amp; Line</a></footer>
+</body>
+</html>
