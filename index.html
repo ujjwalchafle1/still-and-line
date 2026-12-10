@@ -73,9 +73,19 @@
             <div><label for="phone">Phone number <span>*</span></label><input id="phone" type="tel" name="Phone" required autocomplete="tel" maxlength="40"></div>
             <div><label for="occasion">Occasion <small>(optional)</small></label><input id="occasion" name="Occasion" placeholder="e.g. Birthday" maxlength="120"></div>
           </div>
+          <fieldset class="delivery">
+            <legend>Delivery address</legend>
+            <div class="address-grid">
+              <div class="address-line"><label for="address-line-1">Address line 1 <span>*</span></label><input id="address-line-1" name="Delivery address line 1" autocomplete="shipping address-line1" required maxlength="150"></div>
+              <div class="address-line"><label for="address-line-2">Address line 2 <small>(optional)</small></label><input id="address-line-2" name="Delivery address line 2" autocomplete="shipping address-line2" maxlength="150"></div>
+              <div><label for="city">Town or city <span>*</span></label><input id="city" name="Delivery town or city" autocomplete="shipping address-level2" required maxlength="100"></div>
+              <div><label for="postcode">Postcode or ZIP code <span>*</span></label><input id="postcode" name="Delivery postcode" autocomplete="shipping postal-code" required maxlength="20"></div>
+              <div class="address-line"><label for="country">Country <span>*</span></label><input id="country" name="Delivery country" autocomplete="shipping country-name" required maxlength="100"></div>
+            </div>
+          </fieldset>
           <label for="message">Special message <small>(optional)</small></label>
           <textarea id="message" name="Special message" rows="3" maxlength="1500" placeholder="Add a dedication or tell us about your portrait."></textarea>
-          <p class="data-note">Your contact details and photo are sent via FormSubmit to fulfil your order.</p>
+          <p class="data-note">Your contact details, delivery address and photo are sent via FormSubmit to fulfil your order.</p>
           <div class="total">
             <span>Portrait total</span>
             <output id="total" aria-live="polite">Select a size</output>

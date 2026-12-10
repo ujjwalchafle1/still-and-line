@@ -28,7 +28,7 @@ reference.addEventListener('change', () => {
   reference.reportValidity();
 });
 
-for (const field of [form.elements['Full name'], form.elements.Phone]) {
+for (const field of form.querySelectorAll('input:required:not([type]), input[type="tel"]:required')) {
   field.addEventListener('input', () => {
     field.setCustomValidity(field.value && !field.value.trim() ? 'Please complete this field.' : '');
   });
